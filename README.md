@@ -119,8 +119,8 @@ A big part of my work is **document intelligence**: end-to-end pipelines that tu
     <img height="165" src="https://github-readme-stats.vercel.app/api?username=GeenccMustafa&show_icons=true&hide_border=true&count_private=true&bg_color=00000000" alt="GitHub stats">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=GeenccMustafa&layout=compact&hide_border=true&langs_count=6&hide=jupyter%20notebook,roff&theme=github_dark&bg_color=00000000">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GeenccMustafa&layout=compact&hide_border=true&langs_count=6&hide=jupyter%20notebook,roff&bg_color=00000000" alt="Top languages">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=GeenccMustafa&layout=compact&hide_border=true&langs_count=6&hide=jupyter%20notebook%2Croff&theme=github_dark&bg_color=00000000">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GeenccMustafa&layout=compact&hide_border=true&langs_count=6&hide=jupyter%20notebook%2Croff&bg_color=00000000" alt="Top languages">
   </picture>
 </p>
 
