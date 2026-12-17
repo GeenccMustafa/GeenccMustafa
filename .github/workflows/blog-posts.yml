@@ -19,6 +19,6 @@ jobs:
         with:
           feed_list: "https://medium.com/feed/@mustafa.gencc94"
           max_post_count: 5
-          template: "- [$title]($url) <sub>· $date</sub>$newline"
+          template: "$newline- [$title]($url) <sub>· $date</sub>"
           date_format: "mmm d, yyyy"
           commit_message: "Update latest Medium posts"
