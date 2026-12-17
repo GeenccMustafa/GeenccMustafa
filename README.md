@@ -135,7 +135,11 @@ A big part of my work is **document intelligence**: end-to-end pipelines that tu
 
 I write practitioner-focused deep-dives on [Medium](https://medium.com/@mustafa.gencc94). Latest posts (updated daily):
 
-<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:START -->- [Voters Can Block a Data Center. They Can’t Take Back an AI Model.](https://medium.com/@mustafa.gencc94/voters-can-block-a-data-center-they-cant-take-back-an-ai-model-2289ae539fcb?source=rss-6c94da972e82------2) <sub>· Nov 6, 2026</sub>
+- [Cost-Engineered Agentic Coding: Building a Production-Grade Local LLM Proxy, Multi-Agent…](https://aiadvances.org/cost-engineered-agentic-coding-building-a-production-grade-local-llm-proxy-multi-agent-4f5d657f3175?source=rss-6c94da972e82------2) <sub>· Sep 9, 2026</sub>
+- [Nine Days That Split the AI Industry: A Chinese Model, a Self-Inflicted Hack, and the Letter…](https://aiadvances.org/nine-days-that-split-the-ai-industry-a-chinese-model-a-self-inflicted-hack-and-the-letter-7553d27f2175?source=rss-6c94da972e82------2) <sub>· Jul 31, 2026</sub>
+- [The “Thinking” Penalty: Why Pushing AI to Reason Is Breaking Simple Tasks](https://pub.towardsai.net/the-thinking-penalty-why-pushing-ai-to-reason-is-breaking-simple-tasks-b73c43cdecad?source=rss-6c94da972e82------2) <sub>· Jul 27, 2026</sub>
+- [The Death of Token Economics: Why “Cost Per Outcome” is the New Return on Investment &lpar;ROI&rpar;](https://medium.com/@mustafa.gencc94/the-death-of-token-economics-why-cost-per-outcome-is-the-new-return-on-investment-roi-f6c9d5d57c45?source=rss-6c94da972e82------2) <sub>· Jun 23, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 Also a **Transformers & LLMs** series in 13 parts, on attention, training and internals.
