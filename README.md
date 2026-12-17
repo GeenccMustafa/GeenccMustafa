@@ -1,6 +1,6 @@
 # Hi, I'm Mustafa Genc 👋
 
-### AI Engineer · LLM Agent Systems · RAG & Evaluation
+<a href="https://geenccmustafa.github.io/"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1200&color=2A9DC8&vCenter=true&width=520&height=40&lines=AI+Engineer;LLM+Agent+Systems;RAG+%26+Evaluation;Document+AI+%26+OCR" alt="AI Engineer · LLM Agent Systems · RAG & Evaluation"></a>
 
 <p align="left">
   <a href="https://geenccmustafa.github.io/"><img src="https://img.shields.io/badge/Portfolio-1C2D3E?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
@@ -17,6 +17,15 @@ As a **Machine Learning Engineer**, I take agents and **agentic workflows from p
 A big part of my work is **document intelligence**: end-to-end pipelines that turn unstructured documents into structured, queryable knowledge. These pipelines cover OCR, layout analysis, semantic chunking, LLM-based extraction and retrieval. I work with both open-weight and proprietary LLMs, choosing and tuning models for accuracy, latency and cost.
 
 📍 Augsburg, Germany · 🎓 M.Sc. @ Technical University of Munich
+
+---
+
+### 🔭 Currently
+
+- 🏗️ Building [**bundestag-lakehouse**](https://github.com/GeenccMustafa/bundestag-lakehouse), a Bronze → Silver → Gold lakehouse on the Bundestag open-data API (dbt, DuckDB, Airflow)
+- 📚 Working through Stanford CME295 (Transformers & LLMs) with a from-scratch [**code companion**](https://github.com/GeenccMustafa/cme295-companion)
+- 📺 Running [**nerdvana**](https://geenccmustafa.github.io/nerdvana/), a searchable library of ~30K tech videos from 100 YouTube channels
+- 💬 Ask me about agent systems, production RAG, LLM evaluation and document AI
 
 ---
 
@@ -65,16 +74,29 @@ A big part of my work is **document intelligence**: end-to-end pipelines that tu
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
 
 **Evaluation**
-Ragas · DeepEval · ChainForge · SHAP · LIME
+![Ragas](https://img.shields.io/badge/Ragas-1C1C1C?style=flat-square)
+![DeepEval](https://img.shields.io/badge/DeepEval-5B3FD9?style=flat-square)
+![ChainForge](https://img.shields.io/badge/ChainForge-2E7D32?style=flat-square)
+![Langfuse](https://img.shields.io/badge/Langfuse-0A0A0A?style=flat-square)
+![SHAP](https://img.shields.io/badge/SHAP-008BFB?style=flat-square)
+![LIME](https://img.shields.io/badge/LIME-6DB33F?style=flat-square)
 
 **Fine-Tuning & ML**
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-TRL · PEFT / QLoRA · SentenceTransformers · DeepSpeed
+![TRL](https://img.shields.io/badge/TRL-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![PEFT / QLoRA](https://img.shields.io/badge/PEFT%20%2F%20QLoRA-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![SentenceTransformers](https://img.shields.io/badge/SentenceTransformers-1A73E8?style=flat-square)
+![DeepSpeed](https://img.shields.io/badge/DeepSpeed-0078D4?style=flat-square)
 
 **Document AI / OCR**
-Mistral OCR · Docling · LayoutLMv3 · PaddleOCR · PyMuPDF · Textract
+![Mistral OCR](https://img.shields.io/badge/Mistral%20OCR-FA520F?style=flat-square&logo=mistralai&logoColor=white)
+![Docling](https://img.shields.io/badge/Docling-3F51B5?style=flat-square)
+![LayoutLMv3](https://img.shields.io/badge/LayoutLMv3-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![PaddleOCR](https://img.shields.io/badge/PaddleOCR-2932E1?style=flat-square)
+![PyMuPDF](https://img.shields.io/badge/PyMuPDF-00A3E0?style=flat-square)
+![Amazon Textract](https://img.shields.io/badge/Amazon%20Textract-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 
 **MLOps & Infrastructure**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -89,17 +111,40 @@ Mistral OCR · Docling · LayoutLMv3 · PaddleOCR · PyMuPDF · Textract
 
 ---
 
-### ✍️ Writing
+### 📊 GitHub activity
 
-I write practitioner-focused deep-dives on [Medium](https://medium.com/@mustafa.gencc94):
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=GeenccMustafa&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=github_dark&bg_color=00000000">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=GeenccMustafa&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=00000000" alt="GitHub stats">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=GeenccMustafa&layout=compact&hide_border=true&langs_count=6&theme=github_dark&bg_color=00000000">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GeenccMustafa&layout=compact&hide_border=true&langs_count=6&bg_color=00000000" alt="Top languages">
+  </picture>
+</p>
 
-- *I Deployed Local LLMs in Production for a Year* (Parts 1 & 2)
-- *Ollama vs vLLM: A Comprehensive Guide to Local LLM Serving*
-- *PaddleOCR-VL 1.5: A Deep Dive into the 0.9B Model That Outperforms GPT-4o on Document Parsing*
-- *The Architecture of Deception: How RAG Systems Lie to You in Production*
-- *Graphify: Build a Knowledge Graph From Your Entire Codebase Without Sending Your Code to Anyone*
-- **Transformers & LLMs**, a 13-part series on attention, training and internals
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=GeenccMustafa&hide_border=true&theme=github-dark-blue&background=00000000">
+  <img src="https://streak-stats.demolab.com/?user=GeenccMustafa&hide_border=true&background=00000000" alt="Contribution streak">
+</picture>
 
 ---
+
+### ✍️ Writing
+
+I write practitioner-focused deep-dives on [Medium](https://medium.com/@mustafa.gencc94). Latest posts (updated daily):
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+Also a **Transformers & LLMs** series in 13 parts, on attention, training and internals.
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GeenccMustafa/GeenccMustafa/output/github-snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/GeenccMustafa/GeenccMustafa/output/github-snake.svg">
+</picture>
 
 <p align="center"><i>Open to conversations about agent systems, RAG and LLM evaluation. Feel free to reach out.</i></p>
