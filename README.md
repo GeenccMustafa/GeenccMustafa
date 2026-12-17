@@ -36,6 +36,7 @@ A big part of my work is **document intelligence**: end-to-end pipelines that tu
 | Project | What it does |
 |---|---|
 | [**bundestag-lakehouse**](https://github.com/GeenccMustafa/bundestag-lakehouse) 🚧 | End-to-end data platform on the Bundestag open-data API: Bronze → Silver → Gold star schema with dbt, DuckDB and Airflow (in progress) |
+| [**cme295-companion**](https://github.com/GeenccMustafa/cme295-companion) | Lecture-by-lecture syllabus and from-scratch code companion for Stanford CME295: Transformers & Large Language Models |
 | [**graph-versus-vector**](https://github.com/GeenccMustafa/graph-versus-vector) | GraphRAG (Neo4j knowledge graph) vs. vector RAG on multi-hop QA |
 | [**llm-cache-lab**](https://github.com/GeenccMustafa/llm-cache-lab) | Measures prompt/KV caching: cost, TTFT latency and memory, with cold-vs-warm experiments on local Ollama |
 | [**llm-guardrails-benchmark**](https://github.com/GeenccMustafa/llm-guardrails-benchmark) | Benchmarks NeMo Guardrails, Guardrails AI and LlamaGuard on safety, compliance and format adherence |
