@@ -96,7 +96,7 @@ A big part of my work is **document intelligence**: end-to-end pipelines that tu
 ![LayoutLMv3](https://img.shields.io/badge/LayoutLMv3-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![PaddleOCR](https://img.shields.io/badge/PaddleOCR-2932E1?style=flat-square)
 ![PyMuPDF](https://img.shields.io/badge/PyMuPDF-00A3E0?style=flat-square)
-![Amazon Textract](https://img.shields.io/badge/Amazon%20Textract-FF9900?style=flat-square&logo=amazonaws&logoColor=black)
+![Amazon Textract](https://img.shields.io/badge/Amazon%20Textract-B45309?style=flat-square&logo=amazonaws&logoColor=white)
 
 **MLOps & Infrastructure**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -106,7 +106,7 @@ A big part of my work is **document intelligence**: end-to-end pipelines that tu
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
 ![DVC](https://img.shields.io/badge/DVC-13ADC7?style=flat-square&logo=dvc&logoColor=white)
 ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-B45309?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 ---
