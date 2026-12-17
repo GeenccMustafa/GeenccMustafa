@@ -3,9 +3,9 @@
 <a href="https://geenccmustafa.github.io/"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1200&color=2A9DC8&vCenter=true&width=520&height=40&lines=AI+Engineer;LLM+Agent+Systems;RAG+%26+Evaluation;Document+AI+%26+OCR" alt="AI Engineer · LLM Agent Systems · RAG & Evaluation"></a>
 
 <p align="left">
-  <a href="https://geenccmustafa.github.io/"><img src="https://img.shields.io/badge/Portfolio-1C2D3E?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://geenccmustafa.github.io/"><img src="https://img.shields.io/badge/Portfolio-3B6E9E?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/mustafageencc/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://medium.com/@mustafa.gencc94"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+  <a href="https://medium.com/@mustafa.gencc94"><img src="https://img.shields.io/badge/Medium-6B7280?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
   <a href="https://www.youtube.com/@mustafagenc-2025"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="mailto:mustafa.gencc94@gmail.com"><img src="https://img.shields.io/badge/Email-2A9DC8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -56,13 +56,13 @@ A big part of my work is **document intelligence**: end-to-end pipelines that tu
 ### 🛠️ Tech stack
 
 **Agents & LLMs**
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-2F8F83?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-2F8F83?style=flat-square&logo=langgraph&logoColor=white)
 ![Semantic Kernel](https://img.shields.io/badge/Semantic%20Kernel-5C2D91?style=flat-square&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic%20API-191919?style=flat-square&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI%20API-6E4BD8?style=flat-square&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic%20API-C2603E?style=flat-square&logo=anthropic&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-6B7280?style=flat-square&logo=ollama&logoColor=white)
 ![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=flat-square&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
@@ -74,10 +74,10 @@ A big part of my work is **document intelligence**: end-to-end pipelines that tu
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
 
 **Evaluation**
-![Ragas](https://img.shields.io/badge/Ragas-1C1C1C?style=flat-square)
+![Ragas](https://img.shields.io/badge/Ragas-5E6A7D?style=flat-square)
 ![DeepEval](https://img.shields.io/badge/DeepEval-5B3FD9?style=flat-square)
 ![ChainForge](https://img.shields.io/badge/ChainForge-2E7D32?style=flat-square)
-![Langfuse](https://img.shields.io/badge/Langfuse-0A0A0A?style=flat-square)
+![Langfuse](https://img.shields.io/badge/Langfuse-5A67D8?style=flat-square)
 ![SHAP](https://img.shields.io/badge/SHAP-008BFB?style=flat-square)
 ![LIME](https://img.shields.io/badge/LIME-6DB33F?style=flat-square)
 
@@ -96,7 +96,7 @@ A big part of my work is **document intelligence**: end-to-end pipelines that tu
 ![LayoutLMv3](https://img.shields.io/badge/LayoutLMv3-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![PaddleOCR](https://img.shields.io/badge/PaddleOCR-2932E1?style=flat-square)
 ![PyMuPDF](https://img.shields.io/badge/PyMuPDF-00A3E0?style=flat-square)
-![Amazon Textract](https://img.shields.io/badge/Amazon%20Textract-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Amazon Textract](https://img.shields.io/badge/Amazon%20Textract-FF9900?style=flat-square&logo=amazonaws&logoColor=black)
 
 **MLOps & Infrastructure**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -106,7 +106,7 @@ A big part of my work is **document intelligence**: end-to-end pipelines that tu
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
 ![DVC](https://img.shields.io/badge/DVC-13ADC7?style=flat-square&logo=dvc&logoColor=white)
 ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 ---
